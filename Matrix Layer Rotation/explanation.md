@@ -1,0 +1,1 @@
+The function rotates the matrix by layers. Each layer is like a ring around the matrix. For every layer, it first collects all the numbers in that ring. Then it rotates those numbers by r positions. After rotating, it puts the numbers back into their correct places in the matrix. Finally, it prints the rotated matrix row by row.

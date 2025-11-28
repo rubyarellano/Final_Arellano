@@ -1,0 +1,1 @@
+The function calculates the cheapest way to cut a board. It sorts the cut costs from biggest to smallest. It picks the biggest cut first because that saves money. Each cut cost is multiplied by how many pieces it affects. It keeps adding these costs to the total. When all cuts are used, the total cost is returned.
